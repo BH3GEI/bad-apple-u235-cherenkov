@@ -59,7 +59,7 @@ def static(out):
     y = line(y, '↓', F(44, 0), GR, 6)
     y = line(y, '切伦科夫辐射', F(60), BL)
     for i, t in enumerate(('数值模拟', '8 群二维中子输运', '5% 浓缩 UO2 + 轻水', '截面 ENDF/B-VIII.0', '堆芯 2.4 m × 1.8 m',
-                           '1 帧 = 1/30 s，实时', '自动曝光（1 s 均值）')):
+                           '仿真时间 1 帧 = 1/30 s', '自动曝光（1 s 均值）')):
         d.text((x, H - 380 + 50 * i), t, font=F(34, 0), fill=GR)
 
     # right panel headings

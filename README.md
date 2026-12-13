@@ -2,7 +2,7 @@
 
 Each of the 6570 frames of *Bad Apple!!* defines the absorber layout of a two-dimensional light-water reactor core.
 The black silhouette is a region of fuel mixture with 2 % B4C by volume; the rest is the fuel mixture.
-For every video frame (1/30 s of simulated time, real time) a multigroup Monte Carlo calculation gives the
+For every video frame (1/30 s of simulated time; one video second equals one simulated second) a multigroup Monte Carlo calculation gives the
 fission-rate distribution, a regulating absorber keeps the core near criticality, and the image is the Cherenkov
 light produced in the pool water by Compton electrons from prompt fission gamma rays.
 
